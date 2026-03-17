@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+
+<ScrollPane fitToWidth="true" minHeight="600"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.proyectouno.controller.MainController"
+            stylesheets="@../css/styles.css">
+
+    <VBox styleClass="root-container" spacing="20">
+
+        <!-- HEADER -->
+        <HBox styleClass="header" alignment="CENTER_LEFT" spacing="15">
+            <ImageView fitWidth="50" fitHeight="50" preserveRatio="true">
+                <image>
+                    <Image url="@../images/running.png"/>
+                </image>
+            </ImageView>
+            <Label text="Calcula tus sesiones de carrera" styleClass="header-title"/>
+        </HBox>
+
+        <!-- ENTRADAS -->
+        <HBox spacing="30" styleClass="section-box" alignment="CENTER_LEFT">
+            <VBox spacing="5">
+                <Label text="Tu peso actual" styleClass="label-title"/>
+                <HBox spacing="5" alignment="CENTER_LEFT">
+                    <TextField fx:id="txtPeso" promptText="ej. 82" styleClass="input-field"/>
+                    <Label text="kg" styleClass="label-unit"/>
+                </HBox>
+            </VBox>
+            <VBox spacing="5">
+                <Label text="Peso a perder" styleClass="label-title"/>
+                <HBox spacing="5" alignment="CENTER_LEFT">
+                    <TextField fx:id="txtKilosPerder" promptText="ej. 5" styleClass="input-field"/>
+                    <Label text="kg" styleClass="label-unit"/>
+                </HBox>
+            </VBox>
+        </HBox>
+
+        <!-- SLIDER VELOCIDAD -->
+        <VBox styleClass="section-box" spacing="10">
+            <Label fx:id="lblVelocidad" text="Velocidad de carrera: 8 km/h" styleClass="label-title"/>
+            <Slider fx:id="sliderVelocidad" min="6" max="16" value="8"
+                    showTickLabels="true" showTickMarks="true"
+                    majorTickUnit="1" minorTickCount="0"
+                    snapToTicks="true" blockIncrement="1"
+                    styleClass="slider-speed"/>
+            <HBox>
+                <Label text="6 km/h&#10;Caminata rápida" styleClass="label-tick"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="10 km/h&#10;Trote" styleClass="label-tick" alignment="CENTER"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="16 km/h&#10;Carrera rápida" styleClass="label-tick" alignment="CENTER_RIGHT"/>
+            </HBox>
+        </VBox>
+
+        <!-- MINUTOS POR SESION -->
+        <HBox styleClass="section-box" spacing="10" alignment="CENTER_LEFT">
+            <Label text="Minutos por sesión:" styleClass="label-title"/>
+            <TextField fx:id="txtMinutos" promptText="ej. 60" styleClass="input-field"/>
+            <Label text="min" styleClass="label-unit"/>
+        </HBox>
+
+        <!-- BOTON CALCULAR -->
+        <HBox alignment="CENTER">
+            <Button fx:id="btnCalcular" text="Calcular" onAction="#calcular" styleClass="btn-calcular"/>
+        </HBox>
+
+        <!-- RESULTADOS PRINCIPALES -->
+        <HBox styleClass="results-box" spacing="10" alignment="CENTER">
+            <VBox styleClass="result-card-orange" alignment="CENTER" spacing="4">
+                <Label fx:id="lblObjetivo" text="--" styleClass="result-number"/>
+                <Label text="OBJETIVO" styleClass="result-label"/>
+            </VBox>
+            <VBox styleClass="result-card-gray" alignment="CENTER" spacing="4">
+                <Label fx:id="lblKcalTotal" text="--" styleClass="result-number"/>
+                <Label text="KCAL A QUEMAR" styleClass="result-label"/>
+            </VBox>
+            <VBox styleClass="result-card-blue" alignment="CENTER" spacing="4">
+                <Label fx:id="lblKcalHora" text="--" styleClass="result-number"/>
+                <Label text="KCAL/H" styleClass="result-label"/>
+            </VBox>
+            <VBox styleClass="result-card-dark" alignment="CENTER" spacing="4">
+                <Label fx:id="lblHorasTotales" text="--" styleClass="result-number"/>
+                <Label text="TOTALES" styleClass="result-label"/>
+            </VBox>
+        </HBox>
+
+        <!-- SESIONES -->
+        <GridPane fx:id="gridSesiones" styleClass="section-box" hgap="10" vgap="10" alignment="CENTER">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="33.33"/>
+                <ColumnConstraints percentWidth="33.33"/>
+                <ColumnConstraints percentWidth="33.33"/>
+            </columnConstraints>
+        </GridPane>
+
+        <!-- CREDITOS -->
+        <VBox styleClass="credits-box" spacing="10" alignment="CENTER">
+            <Label text="Desarrollado por" styleClass="credits-title"/>
+            <ImageView fx:id="imgFoto" fitWidth="100" fitHeight="100" preserveRatio="true" styleClass="credits-photo">
+                <image>
+                    <Image url="@../images/foto.jpeg"/>
+                </image>
+            </ImageView>
+            <Label fx:id="lblNombre" text="Adolfo Barrón Pantoja" styleClass="credits-name"/>
+            <Label fx:id="lblCorreo" text="adolfo@correo.com" styleClass="credits-email"/>
+            <Label fx:id="lblRed" text="Instagram: @adolfo" styleClass="credits-social"/>
+        </VBox>
+
+    </VBox>
+</ScrollPane>

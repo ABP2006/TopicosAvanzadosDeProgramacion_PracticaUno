@@ -1,0 +1,183 @@
+.root-container {
+    -fx-padding: 20;
+    -fx-background-color: #f5f5f5;
+}
+
+.header {
+    -fx-background-color: #fff8e1;
+    -fx-padding: 15;
+    -fx-background-radius: 10;
+}
+
+.header-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.section-box {
+    -fx-background-color: white;
+    -fx-padding: 15;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.label-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555555;
+    -fx-font-weight: bold;
+}
+
+.label-unit {
+    -fx-font-size: 13px;
+    -fx-text-fill: #888888;
+}
+
+.label-tick {
+    -fx-font-size: 11px;
+    -fx-text-fill: #888888;
+}
+
+.input-field {
+    -fx-pref-width: 100px;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #dddddd;
+    -fx-padding: 5 10;
+}
+
+.btn-calcular {
+    -fx-background-color: #ff7043;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 40;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-calcular:hover {
+    -fx-background-color: #e64a19;
+}
+
+/* TARJETAS DE RESULTADOS PRINCIPALES */
+.results-box {
+    -fx-padding: 10;
+}
+
+.result-card-orange {
+    -fx-background-color: #ff7043;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-pref-width: 140;
+    -fx-pref-height: 80;
+}
+
+.result-card-gray {
+    -fx-background-color: #546e7a;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-pref-width: 140;
+    -fx-pref-height: 80;
+}
+
+.result-card-blue {
+    -fx-background-color: #42a5f5;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-pref-width: 140;
+    -fx-pref-height: 80;
+}
+
+.result-card-dark {
+    -fx-background-color: #5c6bc0;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-pref-width: 140;
+    -fx-pref-height: 80;
+}
+
+.result-number {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.result-label {
+    -fx-font-size: 10px;
+    -fx-text-fill: white;
+}
+
+/* TARJETAS DE SESIONES */
+.session-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.session-duration {
+    -fx-font-size: 13px;
+    -fx-text-fill: #888888;
+}
+
+.session-number {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff7043;
+}
+
+.session-label {
+    -fx-font-size: 10px;
+    -fx-text-fill: #aaaaaa;
+}
+
+.session-detail {
+    -fx-font-size: 11px;
+    -fx-text-fill: #888888;
+}
+
+/* CREDITOS */
+.credits-box {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 6, 0, 0, 2);
+}
+
+.credits-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #aaaaaa;
+}
+
+.credits-photo {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 3);
+    -fx-background-radius: 50%;
+    -fx-clip: circle;
+}
+
+.credits-name {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.credits-email {
+    -fx-font-size: 13px;
+    -fx-text-fill: #888888;
+}
+
+.credits-social {
+    -fx-font-size: 13px;
+    -fx-text-fill: #42a5f5;
+}
+
+.session-card-highlight {
+    -fx-background-color: #fff8e1;
+    -fx-background-radius: 10;
+    -fx-padding: 15;
+    -fx-border-color: #ff7043;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(255,112,67,0.3), 8, 0, 0, 2);
+}
